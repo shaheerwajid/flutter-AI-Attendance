@@ -12,3 +12,22 @@ GeneratedPluginRegistrant.java
 key.properties
 **/*.keystore
 **/*.jks
+
+# Firebase and Google Services (contains API keys)
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Build files
+/build/
+/app/build/
+*.iml
+.idea/
+
+# Environment and config files
+*.log
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
